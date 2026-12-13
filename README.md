@@ -1,4 +1,4 @@
-# Roam India
+### India tourism
 
 Roam India is a React single-page travel discovery app for exploring destinations across India. Visitors can browse destination guides, filter and search places, save favorites during a visit, and create a trip plan stored in their browser.
 
